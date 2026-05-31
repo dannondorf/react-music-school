@@ -40,7 +40,7 @@ const Programs = () => {
                 <Col class=" border-bottom">
                     <div class="media my-5">
                         <img class="d-none d-md-block col-4 img-fluid align-self-center mr-4" src="/assets/drumsMD.jpg"
-                            alt="Generic placeholder image" />
+                            alt="Generic placeholder" />
                         <div class="align-self-center media-body">
                             <h3 class="mt-0">Music Option 1</h3>
                             <p>Cras sit amet nibh libero, in gravida nulla. Nulla vel metus scelerisque ante
@@ -64,7 +64,7 @@ const Programs = () => {
                             ac nisi vulputate fringilla. Donec lacinia congue felis in faucibus.
                         </div>
                         <img class="d-none d-md-block col-4 ml-4 align-self-center" src="/assets/LiveGuitar.jpg"
-                            alt="Generic placeholder image"/>
+                            alt="Generic placeholder"/>
                     </div>
                 </Col>
             </Row>
@@ -72,7 +72,7 @@ const Programs = () => {
                 <Col>
                     <div class="media my-5">
                         <img class="d-none d-md-block col-4 align-self-center mr-4" src="/assets/newViolin.jpg"
-                            alt="Generic placeholder image" />
+                            alt="Generic placeholder" />
                         <div class="media-body align-self-center">
                             <h3 class="mt-0">Music Option 3</h3>
                             <p>Cras sit amet nibh libero, in gravida nulla. Nulla vel metus scelerisque ante
