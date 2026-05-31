@@ -3,7 +3,7 @@ import Header from './HeaderComponent';
 import Footer from './FooterComponent';
 import Home from './HomeComponent';
 import Lessons from './LessonsComponent';
-import { Switch, Route } from 'react-router-dom';
+import { Switch, Route, Redirect } from 'react-router-dom';
 import About from './AboutComponent';
 import Contact from './ContactComponent';
 
@@ -43,6 +43,7 @@ function Main(props) {
                 <Route path='/lessons' component={LessonsPage} />
                 <Route path='/about' component={AboutPage} />
                 <Route path='/contact' component={ContactPage} />
+                <Redirect to='/home' />
             </Switch>
             <Footer />
         </div>
